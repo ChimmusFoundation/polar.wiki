@@ -13,3 +13,4 @@ p is the command to prestige
 - make it more efficient
 - add colour (low priority)
 - add not enough money notification
+- save files
